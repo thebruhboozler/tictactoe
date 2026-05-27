@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>second</name>
+  <version>1.0.0</version>
+  <author>saba</author>
+  <license>BSD-3-Clause</license>
+
+  <build>
+    <projectType>application</projectType>
+    <mainSource>Main.pas</mainSource>
+    <executableName>tictactoe</executableName>
+    <outputDirectory>target</outputDirectory>
+  </build>
+
+
+  <dependencies>
+	  <dependency>
+		  <name>fpgui-framework</name>
+		  <version>2.1.0</version>
+	  </dependency>
+  </dependencies>
+
+  <test>
+    <testSource>TestRunner.pas</testSource>
+    <frameworkOptions>
+      <option>--all --format=plain</option>
+    </frameworkOptions>
+  </test>
+</project>
